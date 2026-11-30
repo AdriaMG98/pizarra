@@ -1,0 +1,49 @@
+{
+  "app": "pizarra",
+  "v": 2,
+  "actual": 0,
+  "laminas": [
+    {
+      "fondo": "oscuro",
+      "objs": [
+        { "type": "line", "x1": 120, "y1": 330, "x2": 300, "y2": 330, "color": "acento", "width": 8 },
+        { "type": "text", "x": 120, "y": 380, "text": "How a web page\nreaches your screen", "size": 104, "bold": true, "color": "ink" },
+        { "type": "text", "x": 120, "y": 700, "text": "A name, an address and a request", "size": 44, "color": "gris" }
+      ]
+    },
+    {
+      "objs": [
+        { "type": "text", "x": 120, "y": 120, "text": "Three stops, one round trip", "size": 80, "bold": true, "color": "ink" },
+        { "type": "step", "x": 156, "y": 330, "n": 1, "r": 36, "color": "ink" },
+        { "type": "step", "x": 816, "y": 330, "n": 2, "r": 36, "color": "ink" },
+        { "type": "step", "x": 1476, "y": 330, "n": 3, "r": 36, "color": "ink" },
+        { "type": "box", "id": "browser", "x1": 120, "y1": 420, "x2": 480, "y2": 660, "text": "Browser\nyou type a name", "size": 40, "bold": true, "color": "ink", "width": 3 },
+        { "type": "box", "id": "dns", "x1": 780, "y1": 420, "x2": 1140, "y2": 660, "text": "DNS\nname to address", "size": 40, "bold": true, "color": "ink", "fill": "acento", "width": 3 },
+        { "type": "box", "id": "server", "x1": 1440, "y1": 420, "x2": 1800, "y2": 660, "text": "Server\nsends the page", "size": 40, "bold": true, "color": "ink", "width": 3 },
+        { "type": "arrow", "from": "browser", "to": "dns", "color": "ink", "width": 4, "texto": "asks" },
+        { "type": "arrow", "from": "dns", "to": "server", "color": "ink", "width": 4, "texto": "points to" },
+        { "type": "text", "x": 120, "y": 800, "text": "The name is for people; the address is for machines.", "size": 48, "color": "gris" }
+      ]
+    },
+    {
+      "objs": [
+        { "type": "text", "x": 120, "y": 120, "text": "Try it from a terminal", "size": 80, "bold": true, "color": "ink" },
+        { "type": "code", "x": 120, "y": 300, "w": 1200, "size": 40, "tema": "oscuro", "text": "# which address is behind the name?\nnslookup example.com\n\n# ask the server for the headers only\ncurl -I https://example.com" },
+        { "type": "text", "x": 120, "y": 860, "text": "Two commands, the whole trip.", "size": 48, "color": "gris" }
+      ]
+    },
+    {
+      "objs": [
+        { "type": "text", "x": 120, "y": 120, "text": "What comes back", "size": 80, "bold": true, "color": "ink" },
+        { "type": "image", "x": 120, "y": 290, "w": 980, "h": 604, "src": "img/terminal.png", "radio": 12 },
+        { "type": "text", "x": 1200, "y": 330, "w": 600, "text": "• A status code\n• Headers about the page\n• Then the HTML itself", "size": 44, "color": "ink" }
+      ]
+    },
+    {
+      "objs": [
+        { "type": "text", "x": 120, "y": 120, "text": "In one sentence", "size": 80, "bold": true, "color": "ink" },
+        { "type": "box", "x1": 120, "y1": 380, "x2": 1800, "y2": 620, "text": "Every page is a question and an answer between two machines.", "size": 56, "bold": true, "color": "ink", "fill": "suave", "width": 2 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "pizarra",
+  "productName": "Pizarra",
+  "version": "1.0.0",
+  "description": "Whiteboard with 16:9 slides for explaining and recording videos, plus an on-screen pen",
+  "author": "Adrià Martínez",
+  "license": "MIT",
+  "repository": "github:AdriaMG98/pizarra",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/app.test.js test/leccion-imagenes.test.js test/render.test.js",
+    "dist": "electron-builder --win portable --x64"
+  },
+  "devDependencies": {
+    "electron": "33.4.11",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "io.github.adriamg98.pizarra",
+    "productName": "Pizarra",
+    "files": ["index.html", "main.js", "preload.js", "leccion-imagenes.js", "icon.png", "fonts/**/*"],
+    "directories": { "output": "dist" },
+    "win": { "target": [{ "target": "portable", "arch": ["x64"] }], "icon": "icon.png" },
+    "portable": { "artifactName": "Pizarra.exe" }
+  }
+}

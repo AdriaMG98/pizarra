@@ -1,0 +1,226 @@
+{
+  "app": "pizarra",
+  "v": 2,
+  "actual": 0,
+  "laminas": [
+    {
+      "fondo": "oscuro",
+      "objs": [
+        {
+          "type": "line",
+          "x1": 120,
+          "y1": 330,
+          "x2": 300,
+          "y2": 330,
+          "color": "acento",
+          "width": 8
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 380,
+          "text": "Cómo llega una web\na tu pantalla",
+          "size": 104,
+          "bold": true,
+          "color": "ink"
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 700,
+          "text": "Un nombre, una dirección y una petición",
+          "size": 44,
+          "color": "gris"
+        }
+      ]
+    },
+    {
+      "objs": [
+        {
+          "type": "text",
+          "x": 120,
+          "y": 120,
+          "text": "Tres paradas, un viaje de ida y vuelta",
+          "size": 80,
+          "bold": true,
+          "color": "ink"
+        },
+        {
+          "type": "step",
+          "x": 156,
+          "y": 330,
+          "n": 1,
+          "r": 36,
+          "color": "ink"
+        },
+        {
+          "type": "step",
+          "x": 816,
+          "y": 330,
+          "n": 2,
+          "r": 36,
+          "color": "ink"
+        },
+        {
+          "type": "step",
+          "x": 1476,
+          "y": 330,
+          "n": 3,
+          "r": 36,
+          "color": "ink"
+        },
+        {
+          "type": "box",
+          "id": "browser",
+          "x1": 120,
+          "y1": 420,
+          "x2": 480,
+          "y2": 660,
+          "text": "Navegador\nescribes un nombre",
+          "size": 40,
+          "bold": true,
+          "color": "ink",
+          "width": 3
+        },
+        {
+          "type": "box",
+          "id": "dns",
+          "x1": 780,
+          "y1": 420,
+          "x2": 1140,
+          "y2": 660,
+          "text": "DNS\nnombre a dirección",
+          "size": 40,
+          "bold": true,
+          "color": "ink",
+          "fill": "acento",
+          "width": 3
+        },
+        {
+          "type": "box",
+          "id": "server",
+          "x1": 1440,
+          "y1": 420,
+          "x2": 1800,
+          "y2": 660,
+          "text": "Servidor\nenvía la página",
+          "size": 40,
+          "bold": true,
+          "color": "ink",
+          "width": 3
+        },
+        {
+          "type": "arrow",
+          "from": "browser",
+          "to": "dns",
+          "color": "ink",
+          "width": 4,
+          "texto": "pregunta"
+        },
+        {
+          "type": "arrow",
+          "from": "dns",
+          "to": "server",
+          "color": "ink",
+          "width": 4,
+          "texto": "apunta a"
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 800,
+          "text": "El nombre es para las personas; la dirección, para las máquinas.",
+          "size": 48,
+          "color": "gris"
+        }
+      ]
+    },
+    {
+      "objs": [
+        {
+          "type": "text",
+          "x": 120,
+          "y": 120,
+          "text": "Pruébalo desde una terminal",
+          "size": 80,
+          "bold": true,
+          "color": "ink"
+        },
+        {
+          "type": "code",
+          "x": 120,
+          "y": 300,
+          "w": 1200,
+          "size": 40,
+          "tema": "oscuro",
+          "text": "# ¿qué dirección hay detrás del nombre?\nnslookup example.com\n\n# pide al servidor solo las cabeceras\ncurl -I https://example.com"
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 860,
+          "text": "Dos comandos, todo el viaje.",
+          "size": 48,
+          "color": "gris"
+        }
+      ]
+    },
+    {
+      "objs": [
+        {
+          "type": "text",
+          "x": 120,
+          "y": 120,
+          "text": "Qué vuelve",
+          "size": 80,
+          "bold": true,
+          "color": "ink"
+        },
+        {
+          "type": "image",
+          "x": 120,
+          "y": 290,
+          "w": 980,
+          "h": 604,
+          "src": "img/terminal.png",
+          "radio": 12
+        },
+        {
+          "type": "text",
+          "x": 1200,
+          "y": 330,
+          "w": 600,
+          "text": "• Un código de estado\n• Cabeceras de la página\n• Después, el HTML",
+          "size": 44,
+          "color": "ink"
+        }
+      ]
+    },
+    {
+      "objs": [
+        {
+          "type": "text",
+          "x": 120,
+          "y": 120,
+          "text": "En una frase",
+          "size": 80,
+          "bold": true,
+          "color": "ink"
+        },
+        {
+          "type": "box",
+          "x1": 120,
+          "y1": 380,
+          "x2": 1800,
+          "y2": 620,
+          "text": "Cada página es una pregunta y una respuesta entre dos máquinas.",
+          "size": 56,
+          "bold": true,
+          "color": "ink",
+          "fill": "suave",
+          "width": 2
+        }
+      ]
+    }
+  ]
+}

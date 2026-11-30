@@ -1,0 +1,22 @@
+{
+  "app": "pizarra",
+  "v": 2,
+  "actual": 0,
+  "laminas": [
+    {
+      "fondo": "oscuro",
+      "objs": [
+        { "type": "text", "x": 120, "y": 380, "text": "Water cycle", "size": 96, "bold": true, "color": "ink" },
+        { "type": "text", "x": 120, "y": 560, "text": "Where the rain comes from", "size": 44, "color": "gris" }
+      ]
+    },
+    {
+      "objs": [
+        { "type": "text", "x": 120, "y": 120, "text": "Up as vapour, down as rain", "size": 80, "bold": true, "color": "ink" },
+        { "type": "box", "id": "sea", "x1": 120, "y1": 420, "x2": 600, "y2": 660, "text": "Sea", "size": 48, "bold": true, "color": "ink", "width": 3 },
+        { "type": "box", "id": "cloud", "x1": 1320, "y1": 420, "x2": 1800, "y2": 660, "text": "Cloud", "size": 48, "bold": true, "color": "ink", "fill": "acento", "width": 3 },
+        { "type": "arrow", "from": "sea", "to": "cloud", "color": "ink", "width": 4, "texto": "evaporates" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "pizarra-render",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Renders Pizarra lessons (.json) to 1920x1080 PNG files",
+  "dependencies": {
+    "playwright": "1.62.1"
+  }
+}
